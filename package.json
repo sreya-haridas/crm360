@@ -1,0 +1,27 @@
+{
+  "name": "crm360-workspace",
+  "version": "1.0.0",
+  "description": "CRM360 - SaaS Customer Relationship Management (CRM) Platform MERN Stack Project",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "crm",
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "nodejs",
+    "sales-pipeline"
+  ],
+  "author": "CRM360 Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
